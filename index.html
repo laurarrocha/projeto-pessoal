@@ -1,120 +1,239 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>https://www.Laurinhadiario.com.br</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfólio Pessoal | Laura Rocha</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
   <link rel="stylesheet" href="style.css">
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
 
-  <header>
-    <div class="logo">laurinhaDiario.com.br</div>
+<header class="header">
 
-    <nav>
-      <a href="#sobre">Sobre</a>
-      <a href="#projetos">Projetos</a>
-      <a href="#contato">Contato</a>
-    </nav>
-  </header>
+  <div class="logo">
+    <span>lau</span>rrocha
+  </div>
 
-  <section class="hero">
+  <nav class="menu">
+    <a href="#sobre">Sobre</a>
+    <a href="#musica">Música</a>
+    <a href="#fotos">Fotos</a>
+    <a href="#objetivos">Objetivos</a>
+    <a href="#contato">Contato</a>
+  </nav>
 
-    <div class="hero-text fade">
-      <h1>Laura Rocha</h1>
-      <h2>Desenvolvimento de sistemas</h2>
-  
+  <button class="btn-theme" id="themeButton">
+    🌙
+  </button>
+
+</header>
+
+
+<!-- HERO -->
+<section class="hero">
+
+  <div class="hero-text">
+
+    <span class="tag">
+      Apresentação Pessoal
+    </span>
+
+    <h1>
+      Olá, eu sou <span>Laura Rocha</span>
+    </h1>
+
+    <p>
+      Uma estudante de desenvolvimento de sistemas.
+      Estou construindo minha trajetória profissional através do aprendizado,
+      da inovação e da vontade constante de evoluir.
+    </p>
+
+    <div class="hero-buttons">
+      <a href="#sobre" class="btn-primary">Conhecer mais</a>
+      <a href="#contato" class="btn-secondary">Contato</a>
+    </div>
+
+  </div>
+
+  <div class="hero-image">
+    <div class="profile-card">
+      <img src="laurafiote.jpeg" alt="Laura Rocha">
+    </div>
+  </div>
+
+</section>
+
+
+<!-- SOBRE -->
+<section class="section" id="sobre">
+
+  <div class="section-title">
+    <h2>Sobre mim</h2>
+    <div class="line"></div>
+  </div>
+
+  <div class="about-container">
+
+    <div class="about-card">
+      <h3>Um pouco sobre mim</h3>
+
       <p>
-        Olá! Seja bem-vindo(a) ao meu site cor de rosa.
-        Aqui você poderá me conhecer melhor, mas se não conhecer terá a chance agora.
+        Olá a todos que acessaram meu site! Meu nome é Laura,
+        moro com meus pais, meu irmão e minhas duas cachorrinhas, uma chamada Rebecca e outra chamada Amora.
       </p>
-  
-      <a href="#contato" class="btn">Entre em contato</a>
-    </div>
-  
-    <div class="hero-img fade">
-      <img src="hellokitty.jpg" alt="Hello Kitty">
-    </div>
-  
-  </section>
-  <section id="sobre">
 
-    <div class="title fade">
-      <h2>Sobre mim</h2>
+      <p>
+        Estou cursando desenvolvimento de sistemas e aprendendo
+        HTML, CSS, JavaScript e várias outras tecnologias.
+      </p>
+
+      <p>
+        Acredito que a evolução acontece através da prática,
+        da disciplina e da vontade de superar desafios.
+      </p>
     </div>
 
-    <div class="cards">
+    <div class="skills-card">
 
-      <div class="card fade">
-        <h3>Um pouco de mim:</h3>
-        <p>
-          Meu nome é Laura tenho 17 anos estou cursando o terceiro ano do ensino médio, curso tambem 
-          tec. Moro em Marília há 17 anos, tenho família em São Paulo, moro com os meus pais meu irmão e minhas
-          duas cachorrinhas, eu e meu irmão temos 8 anos de diferença. Faço aniversário dia 20/02, nasci em 2009
-          amo confeitaria, meu passatempo favorito é assistir série, dormir e viajar.
-        </p>
+      <div class="photo-card"><img src="hello.jpeg" alt=""></div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- MUSICAS -->
+<section class="section pink-bg" id="musica">
+
+  <div class="section-title">
+    <h2>Artistas que eu costumo ouvir</h2>
+    <div class="line"></div>
+  </div>
+
+  <div class="cards">
+
+    <div class="photo-card"><img src="nanda.jpeg" alt=""></div>
+    <div class="photo-card"><img src="kevin.jpeg" alt=""></div>
+    <div class="photo-card"><img src="luanna.jpeg" alt=""></div>
+
+  </div>
+
+</section>
+
+
+<!-- FOTOS -->
+<section class="section" id="fotos">
+
+  <div class="section-title">
+    <h2>Momentos que eu tive</h2>
+    <div class="line"></div>
+  </div>
+
+  <div class="carousel-container">
+
+    <button class="arrow left" id="prevBtn">❮</button>
+
+    <div class="carousel-wrapper">
+
+      <div class="carousel-track" id="carouselTrack">
+
+        <div class="photo-card"><img src="isaelau.jpeg" alt=""></div>
+        <div class="photo-card"><img src="lauefamilia.jpeg" alt=""></div>
+        <div class="photo-card"><img src="laueirmao.jpeg" alt=""></div>
+        <div class="photo-card"><img src="lauei.jpeg" alt=""></div>
+        <div class="photo-card"><img src="isaque.jpeg" alt=""></div>
+        <div class="photo-card"><img src="mae.jpeg" alt=""></div>
+        <div class="photo-card"><img src="maeepai.jpeg" alt=""></div>
+        <div class="photo-card"><img src="mael.jpeg" alt=""></div>
+        <div class="photo-card"><img src="pail.jpeg" alt=""></div>
+        <div class="photo-card"><img src="aura.jpeg" alt=""></div>
+        <div class="photo-card"><img src="sol.jpeg" alt=""></div>
+        <div class="photo-card"><img src="bug.jpeg" alt=""></div>
+        <div class="photo-card"><img src="voi.jpeg" alt=""></div>
+        <div class="photo-card"><img src="isael.jpeg" alt=""></div>
+        <div class="photo-card"><img src="pesq.jpeg" alt=""></div>
+        <div class="photo-card"><img src="laue.jpeg" alt=""></div>
+
       </div>
 
-      <div class="card fade">
-        <h3>Objetivos futuros:</h3>
-        <p>
-        Quando terminar a escola pretendo concursar o enem e começar a trabalhar, porém meu objetivo mesmo
-        é fazer uma faculdade de biomedicina e atuar na área de estética, mas não sei ainda em que parte dela.
-        Tambem tenho um objetivo de viajar para vários lugares diferentes.
-        </p>
-      </div>
-
     </div>
 
-  </section>
+    <button class="arrow right" id="nextBtn">❯</button>
 
-  <section id="projetos">
+  </div>
 
-    <div class="title fade">
-      <h2>Lembrete</h2>
+</section>
+
+
+<!-- OBJETIVOS -->
+<section class="section pink-bg" id="objetivos">
+
+  <div class="section-title">
+    <h2>Objetivos para o Futuro</h2>
+    <div class="line"></div>
+  </div>
+
+  <div class="goals-container">
+
+    <div class="goal-box">
+      <h3>🎓 Evoluir nos estudos</h3>
+      <p>Terminar o terceiro ano do ensino médio, tentar passar em um vestibular e arrumar um emprego.</p>
     </div>
 
-    <div class="cards">
-
-      <div class="card fade">
-        <h3>Observação:</h3>
-        <p>
-          Site criado para apresentar meus hobbies, gostos, objetivos futuros e para que
-          outras pessoas possam saber mais sobre mim.
-        </p>
-      </div>
-
+    <div class="goal-box">
+      <h3>💼 Crescimento profissional</h3>
+      <p>Fazer uma faculdade de biomedicina, atuar na área de estética e sempre buscar evoluir.</p>
     </div>
 
-    <div class="hero-img fade">
-       
-        <img src="https://i.pinimg.com/736x/a4/29/21/a4292104b190ca0bc668b6cb06d0274a.jpg" >
-      
+    <div class="goal-box">
+      <h3>🌎 Sonhos futuros</h3>
+      <p>Tenho várias coisas em mente para fazer futuramente, porém acho que um dos maiores seria viajar,
+        conhecer lugares novos e interessantes.
+      </p>
     </div>
 
-  </section>
+  </div>
 
-  <section id="contato">
+</section>
 
-     <div class="title fade">
-      <h2>Contato</h2>
-    </div>
 
-    <div class="contact fade">
-      <p>Email: DiariodaLaura.1980@gmail.com</p>
-      <p>Instagram: Diariodalau</p>
-      <p>LinkedIn: linkedin.com/in/Lauradiario.oficial</p>
+<!-- CONTATO -->
+<section class="section" id="contato">
 
-      <a href="#" class="btn">Obrigada por acessar esse site!!</a>
-    </div>
+  <div class="section-title">
+    <h2>Contato</h2>
+    <div class="line"></div>
+  </div>
 
-    </section>
+  <div class="contact-box">
+    <p>
+      Obrigada por acessar meu site! 💖
+    </p>
 
-  <footer>
-    © 2026 - Desenvolvido por Laurarrocha
-  </footer>
+    <button class="contact-btn" id="contactButton">
+      Enviar mensagem
+    </button>
+  </div>
 
-  <script src="script.js"></script>
+</section>
+
+
+<!-- FOOTER -->
+<footer class="footer">
+  <p>
+    © 2026 Laurarrocha — Todos os direitos reservados.
+  </p>
+</footer>
+
+<script src="script.js"></script>
+
 </body>
 </html>
